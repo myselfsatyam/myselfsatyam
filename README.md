@@ -1,7 +1,7 @@
 # こんにちは 👋
 
 <div align="center">
-  <img height="250" width="600" alt="Coding Animation" src="https://giphy.com/gifs/sexy-spider-man-spiderman-xTiTnHvXHHxOTcdmxO" />
+  <img height="250" width="600" alt="Coding Animation" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjFwOWF1OGFncW12MHljYjhyNjk1ZWRoeDV3MmQ3bmVzYWN0MmR5MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mEaXdIxc4dmqFTH3uq/giphy.gif" />
 </div>
 
 <br />
